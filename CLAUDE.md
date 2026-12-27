@@ -30,7 +30,7 @@ dotnet test
 dotnet run --project src/Ecommerce.Api
 ```
 
-A API sobe em http://localhost:5229. Tela de testes (Scalar) em /scalar, só em Development.
+A API sobe em http://localhost:5229. Tela de testes (Scalar) em /scalar (a raiz `/` redireciona para lá), só em Development.
 Exemplos de chamadas em `ecommerce.http`.
 
 Os bancos são criados em `src/Ecommerce.Api/` com `EnsureCreated`, sem migrations.

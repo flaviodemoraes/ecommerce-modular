@@ -21,6 +21,7 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();                                                          // /openapi/v1.json
     app.MapScalarApiReference(o => o.DisableAgent().DisableTelemetry());       // /scalar
+    app.MapGet("/", () => Results.Redirect("/scalar")).ExcludeFromDescription();
 }
 
 app.Run();
