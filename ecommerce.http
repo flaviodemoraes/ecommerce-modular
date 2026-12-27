@@ -1,0 +1,25 @@
+@host = http://localhost:5229
+
+### CriarProduto
+POST {{host}}/produtos
+Content-Type: application/json
+
+{ "nome": "Livro", "preco": 50.00, "pesoKg": 0.8 }
+
+### ListarProdutos
+GET {{host}}/produtos
+
+### AdicionarItem (carrinho 1; o produto 1 precisa existir)
+POST {{host}}/carrinhos/1/itens
+Content-Type: application/json
+
+{ "produtoId": 1, "quantidade": 2 }
+
+### VerCarrinho
+GET {{host}}/carrinhos/1?cep=01001-000
+
+### CalcularFrete
+POST {{host}}/frete/calcular
+Content-Type: application/json
+
+{ "pesoTotalKg": 2.5, "cep": "90010-000" }

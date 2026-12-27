@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/Modules/Catalogo/">
+    <Project Path="src/Modules/Catalogo/Catalogo.Contracts/Catalogo.Contracts.csproj" />
+    <Project Path="src/Modules/Catalogo/Catalogo/Catalogo.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Carrinho/">
+    <Project Path="src/Modules/Carrinho/Carrinho.Contracts/Carrinho.Contracts.csproj" />
+    <Project Path="src/Modules/Carrinho/Carrinho/Carrinho.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Frete/">
+    <Project Path="src/Modules/Frete/Frete.Contracts/Frete.Contracts.csproj" />
+    <Project Path="src/Modules/Frete/Frete/Frete.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ecommerce.Api/Ecommerce.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ecommerce.Tests/Ecommerce.Tests.csproj" />
+  </Folder>
+</Solution>
